@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"G:/work_soft/EAE_Firmware/build/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

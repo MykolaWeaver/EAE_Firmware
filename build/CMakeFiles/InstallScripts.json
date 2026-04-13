@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"G:/work_soft/EAE_Firmware/build/cmake_install.cmake",
+		"G:/work_soft/EAE_Firmware/build/_deps/googletest-build/cmake_install.cmake",
+		"G:/work_soft/EAE_Firmware/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"G:/work_soft/EAE_Firmware/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

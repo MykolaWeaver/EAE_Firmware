@@ -1,0 +1,15 @@
+# ninja log v7
+20	1400	7977704162042405	CMakeFiles/can_sim_app.dir/src/main.cpp.obj	263ae949402699d
+1404	1571	7977704175896676	can_sim_app.exe	d07483def0422724
+15	2531	7977704162022381	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	27b2ef1a6ac018b9
+25	2761	7977704162134780	CMakeFiles/unit_tests.dir/tests/test_controller.cpp.obj	97eaea1a70ec6dbb
+29	3078	7977704162174836	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	2fe02dcacc20686c
+9	4013	7977704161913710	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	6ede4769dbc3265d
+4	8429	7977704161913710	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	152cb2de0dac73f2
+8433	8760	7977704246201807	lib/libgtest.a	2dcec27ea8478b8d
+8766	8867	7977704249455577	lib/libgtest_main.a	7acfdd8e9515dae0
+8760	8886	7977704249455577	lib/libgmock.a	5b35e7b29991e6d5
+8887	8973	7977704250730993	lib/libgmock_main.a	ae719fb906c32461
+8868	9313	7977704254929315	unit_tests.exe	1904b470b7f02bfb
+8868	9313	7977704254929315	unit_tests[1]_tests.cmake	1904b470b7f02bfb
+8868	9313	7977704254929315	G:/work_soft/EAE_Firmware/build/unit_tests[1]_tests.cmake	1904b470b7f02bfb

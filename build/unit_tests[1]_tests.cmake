@@ -1,0 +1,7 @@
+add_test([=[PidTest.CalculateOutput]=]  G:/work_soft/EAE_Firmware/build/unit_tests.exe [==[--gtest_filter=PidTest.CalculateOutput]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[PidTest.CalculateOutput]=]  PROPERTIES DEF_SOURCE_LINE G:/work_soft/EAE_Firmware/tests/test_controller.cpp:4 WORKING_DIRECTORY G:/work_soft/EAE_Firmware/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[StateMachineTest.Initialization]=]  G:/work_soft/EAE_Firmware/build/unit_tests.exe [==[--gtest_filter=StateMachineTest.Initialization]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[StateMachineTest.Initialization]=]  PROPERTIES DEF_SOURCE_LINE G:/work_soft/EAE_Firmware/tests/test_controller.cpp:10 WORKING_DIRECTORY G:/work_soft/EAE_Firmware/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[StateMachineTest.TransitionToFault]=]  G:/work_soft/EAE_Firmware/build/unit_tests.exe [==[--gtest_filter=StateMachineTest.TransitionToFault]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[StateMachineTest.TransitionToFault]=]  PROPERTIES DEF_SOURCE_LINE G:/work_soft/EAE_Firmware/tests/test_controller.cpp:15 WORKING_DIRECTORY G:/work_soft/EAE_Firmware/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  unit_tests_TESTS PidTest.CalculateOutput StateMachineTest.Initialization StateMachineTest.TransitionToFault)

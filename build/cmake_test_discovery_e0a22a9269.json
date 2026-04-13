@@ -1,0 +1,33 @@
+{
+  "tests": 3,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "PidTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "CalculateOutput",
+          "file": "G:\/work_soft\/EAE_Firmware\/tests\/test_controller.cpp",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "name": "StateMachineTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "Initialization",
+          "file": "G:\/work_soft\/EAE_Firmware\/tests\/test_controller.cpp",
+          "line": 10
+        },
+        {
+          "name": "TransitionToFault",
+          "file": "G:\/work_soft\/EAE_Firmware\/tests\/test_controller.cpp",
+          "line": 15
+        }
+      ]
+    }
+  ]
+}
